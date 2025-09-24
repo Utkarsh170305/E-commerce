@@ -1,0 +1,138 @@
+/* App.css */
+
+/* General body styling */
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif; /* Added Roboto font */
+  background-color: #f8f9fa; /* Lighter background */
+  color: #212529; /* Darker text for better readability */
+  line-height: 1.6;
+}
+
+/* General container styling - adjusted for more flexibility */
+.container {
+  width: 90%; /* More flexible width */
+  max-width: 1140px; /* Max width for larger screens */
+  margin: 30px auto; /* Adjusted margin */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Softer shadow */
+  background-color: #ffffff;
+  /* Removed display: flex and text-align: center - apply these within components as needed */
+}
+
+/* Example Heading Style (replace .h1 if it's not a global style) */
+h1, h2, h3, h4, h5, h6 {
+  color: #0056b3; /* Darker blue for headings */
+  margin-bottom: 0.75rem;
+}
+
+/* Header styling */
+.header {
+  background-color: #007bff; /* Primary blue */
+  color: #ffffff;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 120px; /* Slightly larger logo */
+  height: auto;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #2c3e50; /* New darker, slightly blue-grey background */
+  padding: 12px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.navbar li {
+  display: inline-block; /* Use inline-block for better spacing control */
+  margin: 0 15px; /* Adjusted margin */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #f8f9fa; /* Light color for links */
+  font-weight: 500; /* Medium weight */
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar a.active { /* Style for active link */
+  color: #ffffff;
+  background-color: #34495e; /* Complementary darker shade for hover/active */
+}
+
+/* Main content area */
+.main-content {
+  padding: 30px 20px; /* More padding */
+}
+
+/* Footer styling */
+.footer {
+  background-color: #343a40; /* Consistent dark background */
+  color: #adb5bd; /* Lighter grey text */
+  padding: 25px 0;
+  text-align: center;
+  margin-top: 40px; /* Add space above footer */
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Button Styles */
+/* Base button reset/defaults (optional but good practice) */
+.btn {
+  display: inline-block;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #212529;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: .375rem .75rem; /* Example padding */
+  font-size: 1rem;
+  border-radius: .25rem; /* Default radius */
+  transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+
+/* Outline Button Style (inspired by image) */
+.btn-outline {
+  color: #6c757d; /* Grey text */
+  border-color: #ced4da; /* Light grey border */
+  background-color: #ffffff; /* White background */
+  padding: 10px 20px; /* Match primary button padding */
+  border-radius: 50px; /* Highly rounded corners */
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline:hover {
+  color: #495057; /* Darker grey text on hover */
+  background-color: #f8f9fa; /* Very light grey background on hover */
+  border-color: #adb5bd; /* Darker border on hover */
+}
+
+/* Add styles for icons inside buttons if needed */
+.btn-outline .icon {
+  margin-right: 8px; /* Space between icon and text */
+  vertical-align: middle; /* Align icon nicely */
+  /* Add size/color styling for icons here */
+}

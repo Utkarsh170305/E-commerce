@@ -1,0 +1,62 @@
+/* Product.css */
+
+.user-dashboard {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Added transition */
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px); /* Lift card slightly on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Increase shadow on hover */
+  }
+  
+  .product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .product-details {
+    padding: 15px 20px; /* Adjusted padding */
+  }
+  
+  .product-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+  }
+  
+  .product-actions button {
+    background-color: #e9ecef; /* Light grey background like image */
+    color: #495057; /* Darker text for contrast */
+    border: 1px solid #ced4da; /* Subtle border */
+    border-radius: 50px; /* Highly rounded corners like image */
+    padding: 8px 18px; /* Slightly adjusted padding */
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.9rem; /* Slightly smaller font */
+    font-weight: 500; /* Medium weight */
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease; /* Added transitions */
+  }
+  
+  .product-actions button:hover {
+    background-color: #dee2e6; /* Slightly darker grey on hover */
+    border-color: #adb5bd;
+    color: #212529;
+  }

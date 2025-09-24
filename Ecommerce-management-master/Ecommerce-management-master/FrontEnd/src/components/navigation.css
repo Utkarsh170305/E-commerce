@@ -1,0 +1,70 @@
+/* Navigation specific overrides and additions */
+
+/* Keep layout properties if this .navbar class is used for specific layout */
+/* Note: If this targets the same element as the .navbar in App.css, */
+/* the background/padding from App.css will apply. */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Removed background-color and padding - handled by App.css */
+    width: 100%; /* Ensure it spans width if needed */
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+.navbar-brand {
+    color: #ffffff; /* White brand color to contrast with dark navbar */
+    font-size: 1.5rem;
+    font-weight: bold; /* Make brand stand out */
+    text-decoration: none; /* Ensure no underline */
+    padding: 0 15px; /* Add some padding */
+}
+.navbar-brand:hover {
+    color: #f8f9fa; /* Slightly off-white on hover */
+}
+
+
+/* Toggler icon styling (assuming it's for mobile view) */
+.navbar-toggler-icon {
+    /* Styling depends heavily on how the icon is implemented (e.g., font, SVG, background image) */
+    /* Provide a basic style assuming it might be text or an icon font */
+     color: #f8f9fa; /* Light color for icon */
+     font-size: 1.25rem; /* Adjust size as needed */
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+    background-color: #ffffff; /* White background for dropdown */
+    border: 1px solid rgba(0,0,0,.15); /* Standard border */
+    border-radius: .25rem; /* Standard border radius */
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.175); /* Standard shadow */
+    margin-top: .125rem; /* Small margin from toggle */
+    padding: .5rem 0; /* Vertical padding */
+}
+
+.dropdown-menu .dropdown-item {
+    color: #212529; /* Dark text for items */
+    padding: .5rem 1.2rem; /* Adjust padding */
+    display: block; /* Ensure items take full width */
+    width: 100%;
+    box-sizing: border-box;
+    clear: both;
+    font-weight: 400;
+    text-align: inherit;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+    text-decoration: none; /* Remove underline */
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu .dropdown-item:hover,
+.dropdown-menu .dropdown-item:focus {
+    background-color: #e9ecef; /* Light grey background on hover/focus */
+    color: #16181b; /* Slightly darker text on hover/focus */
+    text-decoration: none;
+}
+
+/* Remove duplicate/conflicting styles previously present */
+/* .navbar-nav styles removed - handled by App.css .navbar ul */
+/* .nav-link styles removed - handled by App.css .navbar a */
